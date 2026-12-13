@@ -21,14 +21,13 @@ doc/writing-the-report.md explains what each part should contain, and how it is 
 
 ## 1 What I think clean code is, version 1
 
+Based from past experience, my presuppositions are these. It is simpler to modify and understand programs that facilitate the formation of theories regarding their functioning (Naur, 1992), for this, standarization of formats and modularization comes in handy for another programmer to utilize.
 
-<!--
-Replace this comment with one to three paragraphs: what makes code easy or hard to read, test and change, in your
-own words, from the code you have met so far.
+From our experience earlier into the course, Functional Programming offers an example of what makes code more easily testable: few-to-no side-effects, a constrained scope, parametrization, utilizing the composition of functions (thus enabling us to test each separately before testing their composition). 
 
-Written at the end of exercise 03, before the course has said much about clean code, and committed then. Do not
-change the text afterwards: chapter 11 compares with it, and the commit shows when it was written.
--->
+To this there are metrics that I have stumbled upon in my personal reading such as Cyclomatic Complexity (Richards & Ford, 2020, pp. 80–81) that have rendered an intuition into a number, namely, that long code with a myriad branches within is simply harder to truly analyze. It's harder to ensure all branches are properly tested of a gigantic function, whereas it is a far more feasible task when faced with multiple small functions (this is about code coverage, but it is also in great part about knowing *which* tests to make).
+
+Generally, the KISS principle gets one most of the way there. Each section made small, well-contained, modularized (yet connected in understandable forms and architectures), utilizing consistently-named, descriptive functions and being prefferably loosely-coupled enough as to not have to understand the complete system to understand a part thereof.
 
 ## 2 The project and its tools
 
@@ -125,5 +124,8 @@ the chapters that changed your mind.
 -->
 
 ## 12 References
+
+- Naur, P. (1985). Programming as theory building. Microprocessing and Microprogramming, 15(5), 253–261
+- Richards, M., & Ford, N. (2020). Fundamentals of software architecture: An engineering approach. O'Reilly Media.
 
 <!-- The sources you refer to in the text: at least one from the course and one from outside it. -->
